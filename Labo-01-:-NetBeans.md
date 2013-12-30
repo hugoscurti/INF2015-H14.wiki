@@ -1,1 +1,4 @@
-But de la séance : Se familiariser avec l'outil NetBeans.
+Objectifs
+* Apprendre le fonctionnement de NetBeans
+* Ajouter un .jar dans un projet Java
+
