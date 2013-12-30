@@ -7,4 +7,4 @@ Jeudi - 20h30 à 22h30 - PK-S1590
 
 Séances
 =====
-1. NetBeans
+1. [NetBeans](https://github.com/hugoscurti/INF2015-H14/wiki/Labo-01-:-NetBeans)
