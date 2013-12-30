@@ -1,0 +1,1 @@
+But de la séance : Se familiariser avec l'outil NetBeans 
