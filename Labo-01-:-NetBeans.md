@@ -9,6 +9,7 @@ Nous allons utiliser NetBeans 7.3 au courant de la session. Cette séance vous p
 ### Exercice 2 : Ouvrir un projet Java existant
 
 ### Exercice 3 : Ajouter une classe au projet
+Tout d'abord, récupérez le fichier Jar suivant : [Utilitaire.jar](http://accueil.labunix.uqam.ca/~ch891311/pages/INF2015/Utilitaire.jar)
 
 ### Exercice 4 : Ajouter un JAR au projet
 
