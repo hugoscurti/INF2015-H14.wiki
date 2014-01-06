@@ -26,8 +26,8 @@ Tout d'abord, récupérez le fichier Jar suivant : [Utilitaire.jar](http://accue
 
 ### Exercice 6 : Passer des arguments au programme
 
-Informations Supplémentaires
------
+### Informations Supplémentaires
 - Clean
 - Build
 - Exécuter un jar à la console
+- Quelques raccourcis
