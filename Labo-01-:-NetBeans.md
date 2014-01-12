@@ -22,19 +22,19 @@ Lorsqu'on a plusieurs projets NetBeans, on ne veut pas nécessairement qu'ils so
 
 ### Exercice 4 : Ajouter un JAR au projet
 * Tout d'abord, récupérez le fichier Jar suivant : [Utilitaire.jar](http://accueil.labunix.uqam.ca/~ch891311/pages/INF2015/Utilitaire.jar)
-* Modifier votre code pour utiliser une fonction de la classe Utilitaire
+* Modifier votre code pour appeler la fonction de la classe Utilitaire
 
-### Exercice 5 : Manipuler un projet NetBeans
+### Exercice 5 : Passer des arguments au programme
+* Modifiez votre projet pour lui passer des arguments en paramètre.
+* Vérifiez que votre programme reçoit bel et bien les paramètres lors de l'exécution.
+
+### Exercice 6 : Manipuler un projet NetBeans
 Par soucis de portabilité, il peut être pratique d'exporter un projet en dossier compressé et d'importer un projet dans NetBeans à partir d'un dossier compressé.
 
 Dans l'ordre : 
 * Exportez votre projet en format .zip
 * Supprimez votre projet et tous ces sources
 * Importez votre projet de nouveau à l'aide du fichier zip généré
-
-### Exercice 6 : Passer des arguments au programme
-* Modifiez votre projet pour lui passer des arguments en paramètre.
-* Vérifiez que votre programme reçoit bel et bien les paramètres lors de l'exécution.
 
 ### Informations Supplémentaires
 * Debugging
