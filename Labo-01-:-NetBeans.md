@@ -7,7 +7,7 @@ Nous allons utiliser NetBeans 7.3 au courant de la session. Cette séance vous p
 ### Exercice 1 : Créer un projet Java
 Nous créerons un simple projet "Hello World" avec NetBeans
 
-* Tout d'abord, créez un nouveau projet avec NetBeans. Assurez-vous de cocher l'option qui génère automatiquement la classe Main.
+* Tout d'abord, créez un nouveau projet avec NetBeans. Assurez-vous de cocher l'option qui génère automatiquement le Main.
 * Modifiez le code généré pour que celui-ci affiche "Hello World!" à la console
     * Testez votre code
 
@@ -16,17 +16,28 @@ Lorsqu'on a plusieurs projets NetBeans, on ne veut pas nécessairement qu'ils so
 * Tout d'abord, fermez le projet en cours.
 * Ensuite, réouvrez le projet que l'on vient de fermer
 
-### Exercice 3 : Ajouter un JAR au projet
+### Exercice 3 : Ajouter une Classe au projet
+* Ajoutez une classe Fonctions qui contiendra une fonction statique qui affichera un "Hello World!" à la console. Placez cette classe dans un package différent de celui qui contient le Main.
+* Appeler la fonction de la classe Fonctions à l'intérieur du Main.
+
+### Exercice 4 : Ajouter un JAR au projet
 * Tout d'abord, récupérez le fichier Jar suivant : [Utilitaire.jar](http://accueil.labunix.uqam.ca/~ch891311/pages/INF2015/Utilitaire.jar)
-* Modifier votre code pour utiliser une instance de la classe Utilitaire
+* Modifier votre code pour utiliser une fonction de la classe Utilitaire
 
+### Exercice 5 : Manipuler un projet NetBeans
+Par soucis de portabilité, il peut être pratique d'exporter un projet en dossier compressé et d'importer un projet dans NetBeans à partir d'un dossier compressé.
 
-### Exercice 4 : Manipuler un projet NetBeans
+Dans l'ordre : 
+* Exportez votre projet en format .zip
+* Supprimez votre projet et tous ces sources
+* Importez votre projet de nouveau à l'aide du fichier zip généré
 
-### Exercice 5 : Passer des arguments au programme
+### Exercice 6 : Passer des arguments au programme
 * Modifiez votre projet pour lui passer des arguments en paramètre.
+* Vérifiez que votre programme reçoit bel et bien les paramètres lors de l'exécution.
 
 ### Informations Supplémentaires
+* Debugging
 * Clean
 * Build
 * Quelques raccourcis
