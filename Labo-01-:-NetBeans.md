@@ -9,7 +9,8 @@ Nous créerons un simple projet "Hello World" avec NetBeans
 
 * Tout d'abord, créez un nouveau projet avec NetBeans. Assurez-vous de cocher l'option qui génère automatiquement le Main.
 * Modifiez le code généré pour que celui-ci affiche "Hello World!" à la console
-    * Testez votre code
+    * Compilez votre code
+    * Testez que votre application affiche bien "Hello World!" à la console
 
 ### Exercice 2 : Ouvrir un projet Java existant
 Lorsqu'on a plusieurs projets NetBeans, on ne veut pas nécessairement qu'ils soient tous ouverts simultanément.
