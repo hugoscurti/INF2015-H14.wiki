@@ -33,9 +33,9 @@ Lorsqu'on a plusieurs projets NetBeans, on ne veut pas nécessairement qu'ils so
 Par soucis de portabilité, il peut être pratique d'exporter un projet en dossier compressé et d'importer un projet dans NetBeans à partir d'un dossier compressé.
 
 Dans l'ordre : 
-* Exportez votre projet en format .zip
-* Supprimez votre projet et tous ces sources
-* Importez votre projet de nouveau à l'aide du fichier zip généré
+1. Exportez votre projet en format .zip
+2. Supprimez votre projet et tous ces sources
+3. Importez votre projet de nouveau à l'aide du fichier zip généré
 
 ### Informations Supplémentaires
 * Debugging
