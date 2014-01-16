@@ -19,13 +19,14 @@ Lorsqu'on a plusieurs projets NetBeans, on ne veut pas nécessairement qu'ils so
 
 ### Exercice 3 : Ajouter une Classe au projet
 * Ajoutez une classe "Fonctions" à votre projet. Assurez-vous que la classe soit dans le même package que la classe "HelloWorld".
-* Cette classe contiendra une fonction statique "afficherHelloWorld" qui affichera un "Hello World!" à la console.
-* Modifiez votre Main pour que celui-ci fasse appel à la fonction "afficherHelloWorld".
+* Cette classe contiendra une fonction statique afficherHelloWorld qui affichera un "Hello World!" à la console.
+* Modifiez votre Main pour que celui-ci fasse appel à la fonction afficherHelloWorld.
 * Compilez et testez que votre programme affiche toujours "Hello World!".
 
 ### Exercice 4 : Ajouter un JAR au projet
 * Tout d'abord, récupérez le fichier Jar suivant : [Utilitaire.jar](http://accueil.labunix.uqam.ca/~ch891311/pages/INF2015/Utilitaire.jar)
-* Modifier votre code pour appeler la fonction de la classe Utilitaire
+* Ajoutez le fichier Jar à la librairie de votre programme.
+* Modifiez votre code pour appeler la fonction de la classe Utilitaire.
 
 ### Exercice 5 : Passer des arguments au programme
 * Modifiez votre projet pour lui passer des arguments en paramètre.
@@ -37,8 +38,8 @@ Par soucis de portabilité, il peut être pratique d'exporter un projet en dossi
 Dans l'ordre :
  
 1. Exportez votre projet en format .zip
-2. Supprimez votre projet et tous ces sources
-3. Importez votre projet de nouveau à l'aide du fichier zip généré
+2. Supprimez votre projet et toutes ces sources (sauf le fichier zip, évidemment!)
+3. Importez votre projet de nouveau à l'aide du fichier zip généré auparavant
 
 ### Informations Supplémentaires
 * Autres types de fichiers
