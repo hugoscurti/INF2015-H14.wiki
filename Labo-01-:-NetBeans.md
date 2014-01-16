@@ -18,9 +18,9 @@ Lorsqu'on a plusieurs projets NetBeans, on ne veut pas nécessairement qu'ils so
 * Ensuite, réouvrez le projet que l'on vient de fermer.
 
 ### Exercice 3 : Ajouter une Classe au projet
-* Ajoutez une classe _Fonctions_ à votre projet. Assurez-vous que la classe soit dans le même package que la classe _HelloWorl_.
-* Cette classe contiendra une fonction statique afficherHelloWorld qui affichera un "Hello World!" à la console.
-* Modifiez votre Main pour que celui-ci fasse appel à la fonction _afficherHelloWorld_.
+* Ajoutez une classe _Fonctions_ à votre projet. Assurez-vous que la classe soit dans le même package que la classe _HelloWorld_.
+* Ajoutez-y une fonction afficherHelloWorld qui affichera un "Hello World!" à la console.
+* Modifiez votre Main pour que celui-ci instancie un objet _Fonctions_ et appelle _afficherHelloWorld_.
 * Compilez et testez que votre programme affiche toujours "Hello World!".
 
 ### Exercice 4 : Ajouter un JAR au projet
@@ -35,10 +35,11 @@ Tout au long de la session, vous allez devoir utiliser des librairies externes d
 * Modifiez votre code pour instancier un objet _Utilitaire_ et appeler la fonction _afficherQuelqueChose_.
 
 ### Exercice 5 : Passer des arguments au programme
-* Modifiez votre projet pour lui passer des arguments en paramètre.
+* Modifiez votre projet pour lui passer des arguments en paramètre et les afficher à l'exécution.
     * Clique-droit sur le projet -> _Properties_
     * Dans l'onglet _Run_, entrez les arguments dans le champ _Arguments_
-* Vérifiez que votre programme reçoit bel et bien les paramètres lors de l'exécution.
+    * Pour ajouter plusieurs arguments, simplement les séparer d'un espace.
+* Vérifiez que votre programme affiche bel et bien les arguments lors de l'exécution.
     * Les arguments sont stockés dans le tableau _Args_ passé en paramètre de la fonction _Main_
 
 ### Exercice 6 : Exécuter votre programme à la ligne de commande
@@ -54,7 +55,7 @@ Ensuite, compiler votre projet et lancez-le à la console
 * Cliquez sur le bouton "Build Project" ou le bouton "Clean and Build Project"
 * Dans la fenêtre "Output", on peut voir que NetBeans a construit le JAR dans le dossier dist à la racine du projet
 * Ouvrez une fenêtre console et exécuter l'application à l'aide de la commande java -jar ".../dist/HelloWorld.jar"
-* Vous pouvez ajouter des arguments à la console en les entrant à la suite de cette commande, toujours séparé par un espace
+* Vous pouvez ajouter des arguments à la console en les entrant à la suite de la commande, séparé d'un espace.
 
 ### Informations Supplémentaires
 * Autres types de fichiers
