@@ -35,4 +35,3 @@ Lorsqu'on a plusieurs projets NetBeans, on ne veut pas nécessairement qu'ils so
 ### Informations Supplémentaires
 * Autres types de fichiers
 * Debugging
-* Quelques raccourcis
