@@ -7,7 +7,8 @@ Nous allons utiliser NetBeans 7.1 au courant de la session. Cette séance vous p
 ### Exercice 1 : Créer un projet Java
 Nous créerons un simple projet "Hello World" avec NetBeans
 
-* Tout d'abord, créez un nouveau projet Java nommé "HelloWorld". Assurez-vous de cocher l'option qui génère automatiquement le _Main_ (L'option *Create Main Class*).
+* Tout d'abord, créez un nouveau projet Java nommé **HelloWorld**. 
+* Assurez-vous de cocher l'option qui génère automatiquement le _Main_ (L'option **Create Main Class**).
 * Modifiez le code généré pour que celui-ci affiche "Hello World!" à la console
     * Compilez votre code
     * Testez que votre application affiche bien "Hello World!" à la console
@@ -52,10 +53,11 @@ Tout d'abord, assurez-vous que le JAR est généré lors de la compilation
 * Il est préférable que l'option "Copy Dependent Librairies" soit également coché. Cette option fait en sorte que NetBeans copie les libraires externes utilisées par votre projet dans un dossier relatif à l'emplacement du JAR qui est généré
 
 Ensuite, compiler votre projet et lancez-le à la console
-* Cliquez sur le bouton "Build Project" ou le bouton "Clean and Build Project"
-* Dans la fenêtre "Output", on peut voir que NetBeans a construit le JAR dans le dossier dist à la racine du projet
+* Cliquez sur le bouton **Build Project** ou le bouton **Clean and Build Project**
+* Dans la fenêtre **Output**, on peut voir que NetBeans a construit le JAR dans le dossier dist à la racine du projet
 * Ouvrez une fenêtre console et exécuter l'application à l'aide de la commande java -jar ".../dist/HelloWorld.jar"
-* Vous pouvez ajouter des arguments à la console en les entrant à la suite de la commande, séparé d'un espace.
+* Vous pouvez ajouter des arguments à la console en les ajoutant à la suite de la commande, séparé d'un espace.
+* Ex: java -jar HelloWorld.jar premierArgument deuxiemeArgument
 
 ### Informations Supplémentaires
 * Autres types de fichiers
