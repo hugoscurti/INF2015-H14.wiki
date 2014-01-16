@@ -2,7 +2,7 @@ Objectifs
 * Apprendre le fonctionnement de NetBeans
 * Ajouter un .jar dans un projet Java
 
-Nous allons utiliser NetBeans 7.3 au courant de la session. Cette séance vous permettra de vous familiariser avec NetBeans.
+Nous allons utiliser NetBeans 7.1 au courant de la session. Cette séance vous permettra de vous familiariser avec NetBeans.
 
 ### Exercice 1 : Créer un projet Java
 Nous créerons un simple projet "Hello World" avec NetBeans
