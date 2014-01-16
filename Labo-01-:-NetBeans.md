@@ -14,8 +14,8 @@ Nous créerons un simple projet "Hello World" avec NetBeans
 
 ### Exercice 2 : Ouvrir un projet Java existant
 Lorsqu'on a plusieurs projets NetBeans, on ne veut pas nécessairement qu'ils soient tous ouverts simultanément.
-* Tout d'abord, fermez le projet en cours.
-* Ensuite, réouvrez le projet que l'on vient de fermer
+* Tout d'abord, fermez le projet _HelloWorld_.
+* Ensuite, réouvrez le projet que l'on vient de fermer.
 
 ### Exercice 3 : Ajouter une Classe au projet
 * Ajoutez une classe "Fonctions" à votre projet. Assurez-vous que la classe soit dans le même package que la classe "HelloWorld".
@@ -24,13 +24,35 @@ Lorsqu'on a plusieurs projets NetBeans, on ne veut pas nécessairement qu'ils so
 * Compilez et testez que votre programme affiche toujours "Hello World!".
 
 ### Exercice 4 : Ajouter un JAR au projet
-* Tout d'abord, récupérez le fichier Jar suivant : [Utilitaire.jar](http://accueil.labunix.uqam.ca/~ch891311/pages/INF2015/Utilitaire.jar)
-* Ajoutez le fichier Jar à la librairie de votre programme.
-* Modifiez votre code pour appeler la fonction de la classe Utilitaire.
+Tout au long de la session, vous allez devoir utiliser des librairies externes dans votre projet de session.
+* Tout d'abord, assurez-vous que votre projet utilise la plateform java jdk 1.7
+    * Clique-droit sur votre projet -> Properties
+    * Dans l'onglet _Libraries_, vérifiez que le champs **Java Platform** est défini à **JDK 1.7**
+* Ensuite, récupérez le fichier Jar suivant : [Utilitaire.jar](http://accueil.labunix.uqam.ca/~ch891311/pages/INF2015/Utilitaire.jar)
+* Ajoutez le fichier JAR aux librairies de votre programme.
+    * Clique-droit sur le Dossier _Libraries_ -> _Add JAR/Folder..._
+    * Sélectionnez le fichier JAR téléchargé
+* Modifiez votre code pour instancier un objet _Utilitaire_ et appeler la fonction _afficherQuelqueChose_.
 
 ### Exercice 5 : Passer des arguments au programme
 * Modifiez votre projet pour lui passer des arguments en paramètre.
 * Vérifiez que votre programme reçoit bel et bien les paramètres lors de l'exécution.
+    * Les arguments sont stockés dans le tableau _Args_ passé en paramètre de la fonction _Main_
+
+### Exercice 6 : Exécuter votre programme à la ligne de commande
+Lorsque vous développez une projet Java, il est important d'être capable d'exécuter à la console le fichier JAR généré du projet.
+
+Tout d'abord, assurez-vous que le JAR est généré lors de la compilation
+* Cliquez droit sur votre projet -> Properties
+* Dans la section "Build", cliquez sur la sous-section "Packaging"
+* L'option "Build JAR after compiling" doit être coché
+* Il est préférable que l'option "Copy Dependent Librairies" soit également coché. Cette option fait en sorte que NetBeans copie les libraires externes utilisées par votre projet dans un dossier relatif à l'emplacement du JAR qui est généré
+
+Ensuite, compiler votre projet et lancez-le à la console
+* Cliquez sur le bouton "Build Project" ou le bouton "Clean and Build Project"
+* Dans la fenêtre "Output", on peut voir que NetBeans a construit le JAR dans le dossier dist à la racine du projet
+* Ouvrez une fenêtre console et exécuter l'application à l'aide de la commande java -jar ".../dist/HelloWorld.jar"
+* Vous pouvez ajouter des arguments à la console en les entrant à la suite de cette commande, toujours séparé par un espace
 
 ### Informations Supplémentaires
 * Autres types de fichiers
