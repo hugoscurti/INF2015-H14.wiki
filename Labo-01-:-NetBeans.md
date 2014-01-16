@@ -50,12 +50,13 @@ Tout d'abord, assurez-vous que le JAR est généré lors de la compilation
 * Cliquez droit sur votre projet -> Properties
 * Dans la section "Build", cliquez sur la sous-section "Packaging"
 * L'option "Build JAR after compiling" doit être coché
-* Il est préférable que l'option "Copy Dependent Librairies" soit également coché. Cette option fait en sorte que NetBeans copie les libraires externes utilisées par votre projet dans un dossier relatif à l'emplacement du JAR qui est généré
+* Il est préférable que l'option "Copy Dependent Librairies" soit également cochée. Cette option fait en sorte que NetBeans copie les libraires externes utilisées par votre projet dans un dossier **lib** au même emplacement du JAR qui est généré
 
-Ensuite, compiler votre projet et lancez-le à la console
+Ensuite, compilez votre projet et lancez-le à la console
 * Cliquez sur le bouton **Build Project** ou le bouton **Clean and Build Project**
 * Dans la fenêtre **Output**, on peut voir que NetBeans a construit le JAR dans le dossier dist à la racine du projet
-* Ouvrez une fenêtre console et exécuter l'application à l'aide de la commande java -jar ".../dist/HelloWorld.jar"
+    * Building jar: ...\HelloWorld\dist\HelloWorld.jar
+* Ouvrez une fenêtre console et exécuter l'application à l'aide de la commande java -jar "...\dist\HelloWorld.jar"
 * Vous pouvez ajouter des arguments à la console en les ajoutant à la suite de la commande, séparé d'un espace.
 * Ex: java -jar HelloWorld.jar premierArgument deuxiemeArgument
 
