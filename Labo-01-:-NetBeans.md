@@ -32,7 +32,7 @@ Tout au long de la session, vous allez devoir utiliser des librairies externes d
 * Ensuite, récupérez le fichier Jar suivant : [Utilitaire.jar](http://accueil.labunix.uqam.ca/~ch891311/pages/INF2015/Utilitaire.jar)
 * Ajoutez le fichier JAR aux librairies de votre programme.
     * Clique-droit sur le Dossier _Libraries_ -> _Add JAR/Folder..._
-    * Sélectionnez le fichier JAR téléchargé
+    * Ajoutez le fichier JAR téléchargé
 * Modifiez votre code pour instancier un objet _Utilitaire_ et appeler la fonction _afficherQuelqueChose_.
 
 ### Exercice 5 : Passer des arguments au programme
