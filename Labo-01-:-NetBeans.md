@@ -1,4 +1,4 @@
-Objectifs
+### Objectifs
 * Apprendre le fonctionnement de NetBeans
 * Ajouter un .jar dans un projet Java
 
@@ -7,7 +7,7 @@ Nous allons utiliser NetBeans 7.1 au courant de la session. Cette séance vous p
 ### Exercice 1 : Créer un projet Java
 Nous créerons un simple projet "Hello World" avec NetBeans
 
-* Tout d'abord, créez un nouveau projet nommé "HelloWorld". Assurez-vous de cocher l'option qui génère automatiquement une classe contenant le Main.
+* Tout d'abord, créez un nouveau projet nommé "HelloWorld". Assurez-vous de cocher l'option qui génère automatiquement une classe contenant le _Main_.
 * Modifiez le code généré pour que celui-ci affiche "Hello World!" à la console
     * Compilez votre code
     * Testez que votre application affiche bien "Hello World!" à la console
@@ -18,9 +18,9 @@ Lorsqu'on a plusieurs projets NetBeans, on ne veut pas nécessairement qu'ils so
 * Ensuite, réouvrez le projet que l'on vient de fermer.
 
 ### Exercice 3 : Ajouter une Classe au projet
-* Ajoutez une classe "Fonctions" à votre projet. Assurez-vous que la classe soit dans le même package que la classe "HelloWorld".
+* Ajoutez une classe _Fonctions_ à votre projet. Assurez-vous que la classe soit dans le même package que la classe _HelloWorl_.
 * Cette classe contiendra une fonction statique afficherHelloWorld qui affichera un "Hello World!" à la console.
-* Modifiez votre Main pour que celui-ci fasse appel à la fonction afficherHelloWorld.
+* Modifiez votre Main pour que celui-ci fasse appel à la fonction _afficherHelloWorld_.
 * Compilez et testez que votre programme affiche toujours "Hello World!".
 
 ### Exercice 4 : Ajouter un JAR au projet
@@ -36,6 +36,8 @@ Tout au long de la session, vous allez devoir utiliser des librairies externes d
 
 ### Exercice 5 : Passer des arguments au programme
 * Modifiez votre projet pour lui passer des arguments en paramètre.
+    * Clique-droit sur le projet -> _Properties_
+    * Dans l'onglet _Run_, entrez les arguments dans le champ _Arguments_
 * Vérifiez que votre programme reçoit bel et bien les paramètres lors de l'exécution.
     * Les arguments sont stockés dans le tableau _Args_ passé en paramètre de la fonction _Main_
 
