@@ -7,7 +7,7 @@ Nous allons utiliser NetBeans 7.3 au courant de la session. Cette séance vous p
 ### Exercice 1 : Créer un projet Java
 Nous créerons un simple projet "Hello World" avec NetBeans
 
-* Tout d'abord, créez un nouveau projet avec NetBeans. Assurez-vous de cocher l'option qui génère automatiquement le Main.
+* Tout d'abord, créez un nouveau projet nommé "HelloWorld". Assurez-vous de cocher l'option qui génère automatiquement une classe contenant le Main.
 * Modifiez le code généré pour que celui-ci affiche "Hello World!" à la console
     * Compilez votre code
     * Testez que votre application affiche bien "Hello World!" à la console
@@ -18,7 +18,7 @@ Lorsqu'on a plusieurs projets NetBeans, on ne veut pas nécessairement qu'ils so
 * Ensuite, réouvrez le projet que l'on vient de fermer
 
 ### Exercice 3 : Ajouter une Classe au projet
-* Ajoutez une classe "Fonctions" à votre projet.
+* Ajoutez une classe "Fonctions" à votre projet. Assurez-vous que la classe soit dans le même package que la classe "HelloWorld".
 * Cette classe contiendra une fonction statique "afficherHelloWorld" qui affichera un "Hello World!" à la console.
 * Appelez la fonction de la classe Fonctions à l'intérieur du Main.
 * Compilez et testez la fonction.
