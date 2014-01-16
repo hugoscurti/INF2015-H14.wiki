@@ -3,7 +3,7 @@ Page d'accueil des séances de laboratoire du cours INF2015 d'Hiver 2014
 
 Horaire
 =====
-Jeudi - 20h30 à 22h30 - PK-S...
+Jeudi - 20h30 à 22h30 - PK-S1555, PK-S1565 et PK-S1590
 
 Séances
 =====
