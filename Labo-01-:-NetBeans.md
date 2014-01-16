@@ -7,7 +7,7 @@ Nous allons utiliser NetBeans 7.1 au courant de la session. Cette séance vous p
 ### Exercice 1 : Créer un projet Java
 Nous créerons un simple projet "Hello World" avec NetBeans
 
-* Tout d'abord, créez un nouveau projet nommé "HelloWorld". Assurez-vous de cocher l'option qui génère automatiquement une classe contenant le _Main_.
+* Tout d'abord, créez un nouveau projet Java nommé "HelloWorld". Assurez-vous de cocher l'option qui génère automatiquement le _Main_ (L'option *Create Main Class*).
 * Modifiez le code généré pour que celui-ci affiche "Hello World!" à la console
     * Compilez votre code
     * Testez que votre application affiche bien "Hello World!" à la console
