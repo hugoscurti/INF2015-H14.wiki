@@ -18,8 +18,10 @@ Lorsqu'on a plusieurs projets NetBeans, on ne veut pas nécessairement qu'ils so
 * Ensuite, réouvrez le projet que l'on vient de fermer
 
 ### Exercice 3 : Ajouter une Classe au projet
-* Ajoutez une classe Fonctions qui contiendra une fonction statique qui affichera un "Hello World!" à la console. Placez cette classe dans un package différent de celui qui contient le Main.
-* Appeler la fonction de la classe Fonctions à l'intérieur du Main.
+* Ajoutez une classe "Fonctions" à votre projet.
+* Cette classe contiendra une fonction statique "afficherHelloWorld" qui affichera un "Hello World!" à la console.
+* Appelez la fonction de la classe Fonctions à l'intérieur du Main.
+* Compilez et testez la fonction.
 
 ### Exercice 4 : Ajouter un JAR au projet
 * Tout d'abord, récupérez le fichier Jar suivant : [Utilitaire.jar](http://accueil.labunix.uqam.ca/~ch891311/pages/INF2015/Utilitaire.jar)
