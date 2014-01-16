@@ -32,15 +32,6 @@ Lorsqu'on a plusieurs projets NetBeans, on ne veut pas nécessairement qu'ils so
 * Modifiez votre projet pour lui passer des arguments en paramètre.
 * Vérifiez que votre programme reçoit bel et bien les paramètres lors de l'exécution.
 
-### Exercice 6 : Manipuler un projet NetBeans
-Par soucis de portabilité, il peut être pratique d'exporter un projet en dossier compressé et d'importer un projet dans NetBeans à partir d'un dossier compressé.
-
-Dans l'ordre :
- 
-1. Exportez votre projet en format .zip
-2. Supprimez votre projet et toutes ces sources (sauf le fichier zip, évidemment!)
-3. Importez votre projet de nouveau à l'aide du fichier zip généré auparavant
-
 ### Informations Supplémentaires
 * Autres types de fichiers
 * Debugging
