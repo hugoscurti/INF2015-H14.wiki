@@ -20,16 +20,16 @@ Lorsqu'on a plusieurs projets NetBeans, on ne veut pas nécessairement qu'ils so
 
 ### Exercice 3 : Ajouter une Classe au projet
 * Ajoutez une classe _Fonctions_ à votre projet. Assurez-vous que la classe soit dans le même package que la classe _HelloWorld_.
-* Ajoutez-y une fonction afficherHelloWorld qui affichera un "Hello World!" à la console.
+* Ajoutez-y une fonction afficherHelloWorld qui affichera un "Hello World!" à la sortie.
 * Modifiez votre Main pour que celui-ci instancie un objet _Fonctions_ et appelle _afficherHelloWorld_.
 * Compilez et testez que votre programme affiche toujours "Hello World!".
 
 ### Exercice 4 : Ajouter un JAR au projet
 Tout au long de la session, vous allez devoir utiliser des librairies externes dans votre projet de session.
-* Tout d'abord, assurez-vous que votre projet utilise la plateform java jdk 1.7
-    * Clique-droit sur votre projet -> Properties
-    * Dans l'onglet _Libraries_, vérifiez que le champs **Java Platform** est défini à **JDK 1.7**
-* Ensuite, récupérez le fichier Jar suivant : [Utilitaire.jar](http://accueil.labunix.uqam.ca/~ch891311/pages/INF2015/Utilitaire.jar)
+* Tout d'abord, assurez-vous que votre projet utilise la plateforme java **JDK 1.7**
+    * Clique-droit sur votre projet -> _Properties_
+    * Dans l'onglet _Libraries_, vérifiez que le champ **Java Platform** est défini à **JDK 1.7**
+* Ensuite, récupérez le fichier JAR suivant : [Utilitaire.jar](http://accueil.labunix.uqam.ca/~ch891311/pages/INF2015/Utilitaire.jar)
 * Ajoutez le fichier JAR aux librairies de votre programme.
     * Clique-droit sur le Dossier _Libraries_ -> _Add JAR/Folder..._
     * Ajoutez le fichier JAR téléchargé
