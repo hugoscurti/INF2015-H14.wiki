@@ -41,7 +41,6 @@ Dans l'ordre :
 3. Importez votre projet de nouveau à l'aide du fichier zip généré
 
 ### Informations Supplémentaires
+* Autres types de fichiers
 * Debugging
-* Clean
-* Build
 * Quelques raccourcis
