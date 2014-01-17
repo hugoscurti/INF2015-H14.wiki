@@ -20,7 +20,7 @@ Lorsqu'on a plusieurs projets NetBeans, on ne veut pas nécessairement qu'ils so
 
 ### Exercice 3 : Ajouter une Classe au projet
 * Ajoutez une classe _Fonctions_ à votre projet. Assurez-vous que la classe soit dans le même package que la classe _HelloWorld_.
-* Ajoutez-y une fonction afficherHelloWorld qui affichera un "Hello World!" à la sortie.
+* Ajoutez-y une fonction _afficherHelloWorld_ qui affichera un "Hello World!" à la sortie.
 * Modifiez votre Main pour que celui-ci instancie un objet _Fonctions_ et appelle _afficherHelloWorld_.
 * Compilez et testez que votre programme affiche toujours "Hello World!".
 
