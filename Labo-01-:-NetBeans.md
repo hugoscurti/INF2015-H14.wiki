@@ -49,7 +49,7 @@ Lorsque vous développez une projet Java, il est important d'être capable d'ex�
 Tout d'abord, assurez-vous que le JAR est généré lors de la compilation
 * Cliquez droit sur votre projet -> Properties
 * Dans la section "Build", cliquez sur la sous-section "Packaging"
-* L'option "Build JAR after compiling" doit être coché
+* L'option "Build JAR after compiling" doit être cochée
 * Il est préférable que l'option "Copy Dependent Librairies" soit également cochée. Cette option fait en sorte que NetBeans copie les libraires externes utilisées par votre projet dans un dossier **lib** au même emplacement du JAR qui est généré
 
 Ensuite, compilez votre projet et lancez-le à la console
