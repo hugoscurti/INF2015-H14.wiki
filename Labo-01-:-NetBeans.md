@@ -41,7 +41,7 @@ Tout au long de la session, vous allez devoir utiliser des librairies externes d
     * Dans l'onglet _Run_, entrez les arguments dans le champ _Arguments_
     * Pour ajouter plusieurs arguments, simplement les séparer d'un espace.
 * Vérifiez que votre programme affiche bel et bien les arguments lors de l'exécution.
-    * Les arguments sont stockés dans le tableau _Args_ passé en paramètre de la fonction _Main_
+    * Les arguments sont stockés dans le tableau **args** passé en paramètre de la fonction _Main_
 
 ### Exercice 6 : Exécuter votre programme à la ligne de commande
 Lorsque vous développez une projet Java, il est important d'être capable d'exécuter à la console le fichier JAR généré du projet.
