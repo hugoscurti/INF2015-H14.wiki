@@ -114,7 +114,7 @@ Affichez-le à la sortie à l'aide de la fonction [JSON.toString](http://json-li
     
 
 ### Exercice 5 : Créer un document JSON avec les données d'un autre document JSON
-Cette fois, créez une commande en y ajoutant une unité de chaque dont le prix est inférieur à 28$.
+Cette fois, créez une commande en y ajoutant un item de chaque article dont le prix est inférieur à 28$.
 Ajuster le total en fonction du prix de chaque article
     
 Le résultat devrait ressembler à ceci :
@@ -129,21 +129,21 @@ Le résultat devrait ressembler à ceci :
                 "nom": "Robocop",
                 "type": "film",
                 "prix": 9.99,
-                "quantite": 5
+                "quantite": 1
             },
             {
                 "id": 126,
                 "nom": "Captain Phillips",
                 "type": "film",
                 "prix": 27.99,
-                "quantite": 0
+                "quantite": 1
             },
             {
                 "id": 129,
                 "nom": "Lone Ranger",
                 "type": "film",
                 "prix": 20.99,
-                "quantite": 2
+                "quantite": 1
             }
         ]
     }
