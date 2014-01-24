@@ -56,13 +56,13 @@ Ensuite, ajoutez ces librairies à votre projet (Clique-droit sur Libraries -> A
 
 ### Exercice 1 : Lire un fichier JSON
 * Téléchargez le document JSON [suivant](http://accueil.labunix.uqam.ca/~ch891311/pages/INF2015/collection.json)
-* Lisez et convertissez le fichier en objet string dans votre projet
+* Dans un projet Java, effectuez la lecture du fichier vers un string.
 * Vous pouvez utiliser le fichier [FileReader.java](https://github.com/jacquesberger/JSONParsingExample/blob/master/src/main/java/org/jberger/jsonparsingexample/json/FileReader.java) fourni par Jacques pour lire un fichier vers un string.
     * Si vous utilisez ce fichier, vous aurez besoin d'ajouter la librairie [commons-io 2.4](http://commons.apache.org/proper/commons-io/download_io.cgi) à votre projet
 * Convertissez la chaîne de caractères en un objet JSONArray
     * Conseil : [JSONSerializer.toJSON](http://json-lib.sourceforge.net/apidocs/jdk15/net/sf/json/JSONSerializer.html#toJSON\(java.lang.Object\))
     ou [JSONArray.fromObject](http://json-lib.sourceforge.net/apidocs/jdk15/net/sf/json/JSONArray.html#fromObject\(java.lang.Object\))
-* En manipulant l'objet généré, afficher le nombre d'articles différents dans la collection
+* En manipulant l'objet généré, afficher le nombre d'éléments dans la collection
     * Conseil : [JSONArray.size](http://json-lib.sourceforge.net/apidocs/jdk15/net/sf/json/JSONArray.html#size\(\))
     
 Résultat attendu: 
