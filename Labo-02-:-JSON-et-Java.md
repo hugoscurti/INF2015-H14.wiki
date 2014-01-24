@@ -16,7 +16,7 @@ Nous manipulerons du JSON en Java à l'aide de la librairie json-lib.
 ## Retour sur JSON
 
 ### Modéliser un document en JSON
-Modéliser le modèle ci-dessous en un document JSON valide
+Modélisez le modèle ci-dessous en un document JSON valide.
 
     noCommande: 10432
     date: 2014-01-23
