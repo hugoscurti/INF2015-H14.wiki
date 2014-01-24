@@ -3,8 +3,10 @@ Page d'accueil des séances de laboratoire du cours INF2015 d'Hiver 2014
 
 Horaire
 =====
-Jeudi - 20h30 à 22h30 - PK-S1555
+Jeudi - 20h30 à 22h30 - PK-S1555, PK-S1565 et PK-S1590
 
 Séances
 =====
 1. [NetBeans](https://github.com/hugoscurti/INF2015-H14/wiki/Labo-01-:-NetBeans) (16 janvier 2014)
+2. [JSON et Java](https://github.com/hugoscurti/INF2015-H14/wiki/Labo-02-:-JSON-et-Java) (23 janvier 2014)
+
