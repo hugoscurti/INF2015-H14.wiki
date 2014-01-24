@@ -151,3 +151,6 @@ Le résultat devrait ressembler à ceci :
     }
         
 * Valider le document à l'aide de [json-lint](http://jsonlint.com/)
+
+### Solution
+La solution de ce laboratoire se trouve dans ce dépot suivant : [INF2015-H14-JSON](https://github.com/hugoscurti/INF2015-H14-JSON)
