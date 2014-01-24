@@ -10,7 +10,7 @@ Nous manipulerons du JSON en Java à l'aide de la librairie json-lib.
 ###Ressources utiles
 
 * [Site officiel du format JSON](http://json.org/)
-* Validateur de document JSON [json-lint](http://jsonlint.com/)
+* Validateur de documents JSON [json-lint](http://jsonlint.com/)
 * Documentation de la librarie [json-lib](http://json-lib.sourceforge.net/apidocs/jdk15/index.html)
 
 ## Retour sur JSON
