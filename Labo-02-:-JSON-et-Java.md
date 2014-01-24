@@ -51,8 +51,8 @@ Cette librarie dépend des librairies suivantes que nous devons également ajout
 * [commons-logging 1.1.1](http://commons.apache.org/proper/commons-logging/download_logging.cgi)
 * [ezmorph 1.0.6](http://sourceforge.net/projects/ezmorph/files/)
 
-Téléchargez json-lib et ces librairies dépendantes et placez-les de préférence dans un dossier "lib" situé à la racine de votre projet.
-Ensuite, ajoutez ces librairies à votre projet.
+Téléchargez json-lib et ses librairies dépendantes et placez-les de préférence dans un dossier "lib" situé à la racine de votre projet.
+Ensuite, ajoutez ces librairies à votre projet (Clique-droit sur Libraries -> Add JAR/Folder...).
 
 ### Exercice 1 : Lire un fichier JSON
 * Téléchargez le document JSON [suivant](http://accueil.labunix.uqam.ca/~ch891311/pages/INF2015/collection.json)
