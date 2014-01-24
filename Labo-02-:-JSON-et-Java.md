@@ -94,7 +94,7 @@ Le résultat devrait ressembler à ceci :
         
 
 ### Exercice 4 : Créer un objet JSON à l'aide de json-lib
-Créez l'objet JSON suivant uniquement à l'aide de la librarie json-lib
+Créez l'objet JSON suivant à l'aide de la librarie json-lib
     
     {
         "noCommande": 10432,
@@ -108,7 +108,7 @@ Créez l'objet JSON suivant uniquement à l'aide de la librarie json-lib
         ]
     }
         
-* Conseil : [JSONObject.accumulate](http://json-lib.sourceforge.net/apidocs/jdk15/net/sf/json/JSONObject.html#accumulate\(java.lang.String, boolean\))
+* Conseil : [JSONObject.accumulate](http://json-lib.sourceforge.net/apidocs/jdk15/net/sf/json/JSONObject.html#accumulate\(java.lang.String, boolean\)) ou [JSONObject.element](http://json-lib.sourceforge.net/apidocs/jdk15/net/sf/json/JSONObject.html#element\(java.lang.String, boolean\))
         
 Affichez-le à la sortie à l'aide de la fonction [JSON.toString](http://json-lib.sourceforge.net/apidocs/jdk15/net/sf/json/JSON.html#toString\(int\))
     
