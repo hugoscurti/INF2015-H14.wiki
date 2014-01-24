@@ -21,7 +21,7 @@ Modéliser le modèle ci-dessous en un document JSON valide
     noCommande: 10432
     date: 2014-01-23
     total: 63.98
-    articles
+    articles: 
         id: 125
         nom: Breaking Bad
         type: tele-serie
