@@ -114,7 +114,7 @@ Affichez-le à la sortie à l'aide de la fonction [JSON.toString](http://json-li
     
 
 ### Exercice 5 : Créer un document JSON avec les données d'un autre document JSON
-Cette fois, créez une commande en y ajoutant un item de chaque article dont le prix est inférieur à 28$.
+Cette fois, créez une commande en y ajoutant un item de chaque article dont le prix est inférieur à 28.00$.
 Ajuster le total en fonction du prix de chaque article
     
 Le résultat devrait ressembler à ceci :
