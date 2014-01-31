@@ -115,6 +115,9 @@ En tant que collaborateur, on veut maintenant apporter des changements au projet
 Il se peut que vos collaborateurs aient fait des modifications sur votre dépôt distant. Il est donc important d'obtenir ces modifications sur votre dépôt local.
 
 * Clique droit sur le projet -> Git -> Remote -> Pull...
+* Le dépôt distant devrait apparaître automatiquement. Si ce n'est pas le cas, entrez à nouveau les informations du dépôt ainsi que vos informations de connexion GitHub.
+* Sélectionnez la branche **origin/master**, et cliquez sur _Finish_.
+* Vérifiez que les modifications de votre collaborateur sont présentes dans votre projet local.
 
 ### Voir les différences entre la copie de travail et le dépôt local
 
@@ -124,6 +127,11 @@ entre la version sur laquelle vous travaillez et celle qui est stocké sur le d�
 * Effectuez des modifications sur un fichier.
     * Vous remarquerez que le fichier deviendra bleu.
 * Clique droit sur le fichier -> Git > Diff
+    * À gauche, vous avez la version qui se trouvant sur votre dépôt local
+    * À droite, vous avez la version que vous être entrain de modifier
+* Vous pouvez naviguer à travers les différences avec les flèches en haut de la fenêtre
+
+
 
 ### Exercice 8 : Annuler une modification
 
