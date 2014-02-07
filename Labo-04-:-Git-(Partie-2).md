@@ -39,7 +39,7 @@ Pour ceux qui n'ont jamais utilisé une console bash, voici quelques information
 * `mkdir <nom répertoire>` : créer un répertoire vide
 * `rm <nom fichier>` : supprimer un fichier
 * `rmdir <nom répertoire>` : supprimer un répertoire
-* lorsque vous entrez un chemin, vous pouvez autocomplété la partie de chemin que vous rentrez avec _tab_.
+* lorsque vous entrez un chemin, vous pouvez autocompléter la partie de chemin que vous rentrez avec _tab_.
 
 
 ***
