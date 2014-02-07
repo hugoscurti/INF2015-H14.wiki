@@ -3,7 +3,7 @@ Objectifs
 * Manipuler un dépôt distant sur GitHub
 
 Ressources utiles
-* [Commandes de bases dans Git Bash](http://www.codeproject.com/Articles/457305/Basic-Git-Command-Line-Reference-for-Windows-Users)
+* [Commandes de base dans Git Bash](http://www.codeproject.com/Articles/457305/Basic-Git-Command-Line-Reference-for-Windows-Users)
 
 Ce laboratoire est une introduction à l'utilisation de git à la console. Nous effectuerons semblablement les mêmes manipulations qu'au laboratoire précédent, mais à l'aide de _git-bash_.
 
