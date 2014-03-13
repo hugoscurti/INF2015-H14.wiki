@@ -12,3 +12,4 @@ Séances
 3. [Git avec NetBeans](https://github.com/hugoscurti/INF2015-H14/wiki/Labo-03-:-Git-avec-NetBeans) (30 janvier 2014)
 4. [Git (Partie 2)](https://github.com/hugoscurti/INF2015-H14/wiki/Labo-04-:-Git-(Partie-2)) (6 février 2014)
 5. [JUnit 4](https://github.com/hugoscurti/INF2015-H14/wiki/Labo-05-:-JUnit-4) (6 mars 2014)
+6. [TDD](https://github.com/hugoscurti/INF2015-H14/wiki/Labo-06-:-TDD) (13 mars 2014)
