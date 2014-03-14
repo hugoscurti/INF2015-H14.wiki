@@ -25,11 +25,11 @@ Exemple: Pour le membre *Hugo Scurti*, inscrit *le 04 mars 2012*, son numéro de
 1. Dans la classe MembreTest, nous créerons un test pour cette fonctionnalité. Appelons ce test _**testObtenirNumeroMembre()**_.
     * Vous devez implémenter ce test en appelant une fonction de Membre qui n'existe pas encore. Il est donc normal qu'il y ait une erreur dans le test à ce moment-ci.
     * Comme nous devrons instancier des dates, je vous ai mis dans la classe de test un objet _SimpleDateFormat_ qui vous sera utile pour les tests de la classe _Membre_.
-2. Dans la classe Membre, écrivez la fonction **ObtenirNumeroMembre()** et faite-la retourner une valeur qui fera échouer le test (par exemple, retourner une chaîne vide).
+2. Dans la classe Membre, écrivez la fonction **obtenirNumeroMembre()** et faite-la retourner une valeur qui fera échouer le test (par exemple, retourner une chaîne vide).
     * Vérifiez que le test échoue réellement.
-3. Implémentez pour vrai la fonction **ObtenirNumeroMembre()** pour que le test réussisse.
+3. Implémentez pour vrai la fonction **obtenirNumeroMembre()** pour que le test réussisse.
 4. Refactorez la fonctionnalité jusqu'à temps que vous êtes satisfait du design!
-    * Dans le cas de la fonction **ObtenirNumeroMembre()**, une possibilité de refactoring serrait de calculer la valeur du numéro de membre lors de l'instanciation et de la stocker dans une variable, puis simplement retourner la valeur stocké lors de l'appel de la fonction.
+    * Dans le cas de la fonction **obtenirNumeroMembre()**, une possibilité de refactoring serrait de calculer la valeur du numéro de membre lors de l'instanciation et de la stocker dans une variable, puis simplement retourner la valeur stocké lors de l'appel de la fonction.
 
 ### Exercice 2 : Ajout d'une autre fonctionalités de la classe _Membre_
 
