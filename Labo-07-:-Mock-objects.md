@@ -17,7 +17,7 @@ Cependant, cette méthode envoi réellement un courriel aux membres du cours!! L
 
 Comme nous voudrons "mocker" la classe **MailSender**, nous devons extraire cette composante de la classe _Cours_.
 Au lieu que l'objet _Cours_ instancie à l'interne un MailSender, nous allons lui passer au constructeur un objet MailSender qu'il utilisera par la suite.
-*C'est le principe de l'injection de dépendance.*
+*C'est le principe de l'injection de dépendances.*
 
 1. Modifier le constructeur pour qu'il accepte un 3e paramètre de type _MailSender_.
 2. Modifier le code du constructeur pour qu'on assigne à la variable interne _mailSender_ l'objet _MailSender_ passé en paramètre.
