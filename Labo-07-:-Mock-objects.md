@@ -22,7 +22,7 @@ Au lieu que l'objet _Cours_ instancie à l'interne un MailSender, nous allons lu
 1. Modifier le constructeur pour qu'il accepte un 3e paramètre de type _MailSender_.
 2. Modifier le code du constructeur pour qu'on assigne à la variable interne _mailSender_ l'objet _MailSender_ passé en paramètre.
 
-Nous venons de créer une injection de dépendance pour la classe _Cours_.
+Nous venons de créer une injection de dépendances pour la classe _Cours_.
 
 
 ### Exercice 2 : Créer un mock pour tester la fonction _envoyerCourrielMembres_ de la classe _Cours_
@@ -37,17 +37,16 @@ Nous venons de créer une injection de dépendance pour la classe _Cours_.
 Le but de cette manipulation est de pouvoir créer des bons tests unitaires sur la fonction _envoyerCourrielMembres_.
 
 * Creez quelques tests sur la fonction _envoyerCourrielMembres_ en utilisant l'objet Mock créé précédemment.
-    * Exemple de test : ajouter quelques membres au cours et vérifier que le mock a envoyé le bon nombre de courriel.
+    * Exemple de test : ajouter quelques membres au cours et vérifier que le mock a envoyé le bon nombre de courriels.
     
 
 ### Exercice 4 : Mocker en utilisant un _wrapper_
-Il est possible que la classe que l'on veut mocker ne nous permette pas de l'instancier sans faire un accès à des données. C'est le cas pour la classe
-_FileWriter_. En effet, comme le _FileWriter_ crée impérativement un fichier dans chacun de ses constructeurs, il faut contourner ça en l'englobant dans un wrapper.
+Il est possible que la classe que l'on veut mocker ne nous permette pas de l'instancier sans faire un accès à des données. C'est le cas pour la classe _FileWriter_. En effet, comme le _FileWriter_ crée impérativement un fichier dans chacun de ses constructeurs, il faut contourner ça en l'englobant dans un wrapper.
 
-**Remarque** : Le _FileWriterWrapper_ prend un **FileWriter** en paramètre et appelle la fonction _Write_ du _FileWriter_ lorsqu'on apelle la fonction _Write_ du _FileWriterWrapper_.
+**Remarque** : Le _FileWriterWrapper_ prend un _FileWriter_ en paramètre et appelle la fonction _Write_ du _FileWriter_ lorsqu'on apelle la fonction _Write_ du _FileWriterWrapper_.
 
 * Examinez la classe _FileWriterWrapper_ et créez un Mock object qui hérite du _FileWriterWrapper_
     * Votre mock doit redéfinir la méthode write.
     * Si l'on redéfinit la méthode write, la classe parente n'utilisera pas le _FileWriter_ interne. On peut donc passer un _FileWriter_ nul lors de l'appel au constructeur de la classe parent.
-    * Comme on veut garder traces de ce que le mock va écrire, on peut stoquer ce qu'il écrira dans un string que l'on gardera en variable protégée dans le mock.
+    * Comme on veut garder traces de ce que le mock va écrire, on peut stoquer ce qu'il écrira dans un string que l'on gardera dans une variable protégée dans le mock.
 * Nous voulons tester la fonction _genererRapport_ de la classe **Rapport**. Comme vous pouvez le voir, nous avons déjà injecter la dépendance du FileWriterWrapper dans la classe **Rapport**. Il ne vous reste qu'à rédiger quelques tests sur la fonction en utilisant le mock précédemment créé.
