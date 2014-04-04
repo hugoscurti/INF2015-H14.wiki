@@ -6,20 +6,18 @@ Objectifs
 ### Introduction à Maven
 Maven est un outil de construction automatisée et de gestion de dépendances.
 Maven peut être utilisé à la ligne de commande. Lorsqu'on manipule un projet Maven dans NetBeans, ce dernier nous fait abstraction des commandes Maven. Nous allons utiliser NetBeans pour commencer.
- mais il est également inclu dans l'installation de NetBeans.
 
-Maven fonctionne avec des _Goals_. Les goals qui sont des sortes de commandes qui sont exécutées par Maven. Il y a une panoplie de _Goals_ et l'on peu même en créer nous-même. Ceux qui nous intéresseront le plus sont les suivants :
+Maven fonctionne avec des _Goals_. Les goals sont des sortes de commandes qui sont exécutées par Maven. Il y a une panoplie de _Goals_ et l'on peu même en créer nous-même. Ceux qui nous intéresseront le plus sont les suivants :
 * clean
 * validate
 * compile
 * package
 * test
 
-Lorsque vous utilisez un projet maven dans NetBeans, NetBeans appelle les _goals_ maven lorsqu'on exécute des tâches de base sur un projet (build, clean, clean and build, run, ...)
+Lorsque vous utilisez un projet maven dans NetBeans, NetBeans appelle les _goals_ Maven lorsqu'on exécute des tâches de base sur un projet (build, clean, clean and build, run, test, ...)
     
 ### Exercice 1 : Créer un exemple de projet Maven
-Pour débuter, nous allons créer un exemple de projet maven. 
-Ceci nous permettra de voir la structure d'un projet Maven et de comprendre comment travailler avec un projet Maven.
+Pour débuter, nous allons créer un exemple de projet Maven. Ceci nous permettra de voir la structure d'un projet Maven et de comprendre comment travailler avec un projet Maven.
 
 * File -> New Project...
 * Selectionez dans la catégorie __Maven__ le type __Java Application__
@@ -48,7 +46,7 @@ La hiérarchie de votre application devrait ressembler à ceci :
                                 `-- App.java
 
     
-### Convertir un projet NetBeans existant en maven
+### Convertir un projet NetBeans existant en Maven
 Pour votre projet de session, vous devez utiliser netbeans. Nous verrons alors comment convertir un projet existant en projet Maven.
 
 1. Faire un _clean_ du projet
@@ -76,8 +74,9 @@ Vous pouvez mettre les fichiers et dossiers suivants dans un dossier de backup(p
   <url>http://maven.apache.org</url>
 </project>
 ```
+    * N'oubliez-pas de changer les valeurs du pom.xml pour ceux qui correspondent à votre projet, notamment les attributs groupId, artifact et name.
 
-4. Spécifier à maven le répertoire sources et le répertoire de test
+4. Spécifier à Maven le répertoire source et le répertoire de tests
 2 options s'offrent à vous : 
     * Option 1: Garder votre hiérarchie actuelle de fichiers et spécifier explicitement les deux répertoires dans le pom.xml
         Vous devez ajouter les lignes suivantes dans le pom.xml : 
@@ -87,7 +86,7 @@ Vous pouvez mettre les fichiers et dossiers suivants dans un dossier de backup(p
           <testSourceDirectory>test</testSourceDirectory>
         </build>
         ```
-        * Je vous conseille moins d'y aller de cette façon car la structure recommandé d'un projet maven ne sera pas nécessairement respecté
+        * Je vous conseille moins d'y aller de cette façon car la structure recommandée d'un projet Maven ne sera probablement pas respecté.
         
     * Option 2: Utiliser la hiérarchie maven par défaut
     Si votre groupId est com.macompagnie.application, vos répertoires devront être organisés de cette façon : 
@@ -117,7 +116,7 @@ Vous pouvez mettre les fichiers et dossiers suivants dans un dossier de backup(p
 ### Ajouter une dépendance : junit 4
   
 Comme vous utilisez junit pour effectuer vos tests, vous devez ajouter cette dépendance au __pom.xml__
-Il est facile d'ajouter des dépendances Maven dans NetBeans car celui-ci nous permet de chercher à travers le répertoire global de maven.
+Il est facile d'ajouter des dépendances Maven dans NetBeans car celui-ci nous permet de chercher une dépendance à travers le répertoire local(sur votre poste) et le repertoire central de Maven.
 
 1. Ouvrez le fichier _pom.xml_
 2. Cliquez-droit -> Insert Code... -> Dependecy
@@ -125,12 +124,13 @@ Il est facile d'ajouter des dépendances Maven dans NetBeans car celui-ci nous p
 4. Éclatez le résultat "junit : junit" et sélectionnez la version 4
 5. Changer la valeur de __Scope__ pour __test__
 
+Essayez de rouler vos tests pour vérifier que ça fonctionne bien.
 
 ### Ajouter une dépendance : json-lib
 
 Si vous utilisez la librairie __json-lib__ pour la manipulation des objets JSON, sachez que ce projet existe en tant que dépendance sur Maven!
 
-* Allez-y de la même façon que pour junit, mais ne changer pas le scope.
+* Allez-y de la même façon que pour junit,  mais ne changer pas le scope.
 * Sélectionnez la version 2.4 (jdk15)
 * Assurez-vous que le champs __Classifier__ contient __jdk15__.
 * Compilez et vérifiez que vous avez accès aux classes contenu dans json-lib
