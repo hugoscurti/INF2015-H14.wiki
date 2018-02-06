@@ -29,7 +29,7 @@ Tout au long de la session, vous allez devoir utiliser des librairies externes d
 * Tout d'abord, assurez-vous que votre projet utilise la plateforme java **JDK 1.7**
     * Clique-droit sur votre projet -> _Properties_
     * Dans l'onglet _Libraries_, vérifiez que le champ **Java Platform** est défini à **JDK 1.7**
-* Ensuite, récupérez le fichier JAR suivant : [Utilitaire.jar](http://accueil.labunix.uqam.ca/~ch891311/pages/INF2015/Utilitaire.jar)
+* Ensuite, récupérez le fichier JAR suivant : [Utilitaire.jar](https://github.com/hugoscurti/INF2015-H14/raw/master/Utilitaire.jar)
 * Ajoutez le fichier JAR aux librairies de votre programme.
     * Clique-droit sur le Dossier _Libraries_ -> _Add JAR/Folder..._
     * Ajoutez le fichier JAR téléchargé
