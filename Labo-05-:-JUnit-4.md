@@ -31,7 +31,7 @@ Dans ce laboratoire, nous créerons plusieurs tests unitaires à l'aide du frame
 * @After
 * @Test(Timeout = ...)
 
-====
+- - -
 Tout d'abord, récupérez le projet [INF2015-UnitTesting](https://github.com/hugoscurti/INF2015-UnitTesting).
 
 ### Exercice 1 : Tests unitaires de base
