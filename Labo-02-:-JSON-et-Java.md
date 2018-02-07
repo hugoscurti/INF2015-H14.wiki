@@ -7,7 +7,7 @@ Objectifs
 
 Nous manipulerons du JSON en Java à l'aide de la librairie json-lib.
 
-###Ressources utiles
+### Ressources utiles
 
 * [Site officiel du format JSON](http://json.org/)
 * Validateur de documents JSON [json-lint](http://jsonlint.com/)
