@@ -51,13 +51,13 @@ Cette librarie dépend des librairies suivantes que nous devons également ajout
 * [commons-logging 1.1.1](http://commons.apache.org/proper/commons-logging/download_logging.cgi)
 * [ezmorph 1.0.6](http://sourceforge.net/projects/ezmorph/files/)
 
-Pour vous faciliter la tâche, je vous ai mis les librairies dépendantes de json-lib dans [ce fichier zip](http://accueil.labunix.uqam.ca/~ch891311/pages/INF2015/lib.zip)
+Pour vous faciliter la tâche, je vous ai mis les librairies dépendantes de json-lib dans [ce fichier zip](https://github.com/hugoscurti/INF2015-H14/raw/master/lib.zip)
 
 Téléchargez json-lib et ses librairies dépendantes et placez-les de préférence dans un dossier "lib" situé à la racine de votre projet.
 Ensuite, ajoutez ces librairies à votre projet (Clique-droit sur Libraries -> Add JAR/Folder...).
 
 ### Exercice 1 : Lire un fichier JSON
-* Téléchargez le document JSON [suivant](http://accueil.labunix.uqam.ca/~ch891311/pages/INF2015/collection.json)
+* Téléchargez le document JSON [suivant](https://github.com/hugoscurti/INF2015-H14/raw/master/collection.json)
 * Dans un projet Java, effectuez la lecture du fichier vers un string.
 * Vous pouvez utiliser le fichier [FileReader.java](https://github.com/jacquesberger/JSONParsingExample/blob/master/src/main/java/org/jberger/jsonparsingexample/json/FileReader.java) fourni par Jacques pour lire un fichier vers un string.
     * Si vous utilisez ce fichier, vous aurez besoin d'ajouter la librairie [commons-io 2.4](http://commons.apache.org/proper/commons-io/download_io.cgi) à votre projet
